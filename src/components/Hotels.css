@@ -1,0 +1,10 @@
+.hotels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.hotel { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.hotel__img { aspect-ratio: 316 / 380; }
+.hotel__info { display: flex; flex-direction: column; gap: 12px; }
+.hotel__name { font-size: 16px; font-weight: 500; line-height: 24px; }
+.hotel__row { display: flex; align-items: center; gap: 4px; justify-content: space-between; }
+.hotel__place { display: flex; align-items: center; gap: 4px; min-width: 0; font-size: 14px; line-height: 20px; color: var(--muted); }
+.hotel__stars { display: flex; gap: 2px; flex-shrink: 0; }
+@media (max-width: 1100px) { .hotels { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .hotels { grid-template-columns: 1fr; gap: 24px; } .hotel__img { aspect-ratio: 4 / 3; } }

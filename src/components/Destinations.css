@@ -1,0 +1,7 @@
+.dest { display: grid; grid-template-columns: repeat(6, 1fr); gap: 32px; }
+.dest__item { display: flex; flex-direction: column; gap: 8px; }
+.dest__img { aspect-ratio: 200 / 180; }
+.dest__name { font-size: 16px; font-weight: 500; line-height: 24px; }
+.dest__sub { font-size: 14px; line-height: 20px; color: var(--muted); }
+@media (max-width: 1100px) { .dest { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+@media (max-width: 560px) { .dest { grid-template-columns: repeat(2, 1fr); gap: 16px; } }

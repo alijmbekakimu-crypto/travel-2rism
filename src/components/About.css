@@ -1,0 +1,5 @@
+.about { width: min(1128px, 100% - 48px); margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+.about__col { display: flex; flex-direction: column; align-items: flex-start; gap: 32px; }
+.about__text { font-size: 16px; line-height: 32px; color: #5b5b5b; }
+.about__img { aspect-ratio: 556 / 488; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } .about__text { line-height: 28px; } }

@@ -1,0 +1,6 @@
+.acts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.act { display: flex; flex-direction: column; gap: 16px; }
+.act__img { aspect-ratio: 316 / 380; }
+.act__name { font-size: 16px; font-weight: 500; line-height: 24px; }
+@media (max-width: 1100px) { .acts { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .acts { gap: 16px; } .act__img { aspect-ratio: 1 / 1; } }

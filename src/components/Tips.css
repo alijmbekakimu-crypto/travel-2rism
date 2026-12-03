@@ -1,0 +1,16 @@
+.tips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+.tip { display: grid; grid-template-columns: minmax(0, 316px) 1fr; }
+.tip__img { aspect-ratio: 316 / 380; }
+.tip__content { display: flex; flex-direction: column; justify-content: space-between; padding-left: 32px; min-width: 0; }
+.tip__text { display: flex; flex-direction: column; gap: 16px; padding-bottom: 16px; }
+.tip__title { font-size: 24px; font-weight: 600; line-height: 36px; }
+.tip__p { font-size: 16px; line-height: 24px; color: var(--muted); }
+.tip__info { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.tip__info span { display: flex; align-items: center; gap: 4px; font-size: 12px; line-height: 16px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 1200px) { .tips { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .tip { grid-template-columns: 1fr; gap: 16px; }
+  .tip__content { padding-left: 0; }
+  .tip__img { aspect-ratio: 4 / 3; }
+  .tip__title { font-size: 20px; line-height: 30px; }
+}
